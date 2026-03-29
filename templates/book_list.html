@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Yangi kitob qo'shish</title>
+</head>
+<body>
+
+<h1>Yangi kitob qo'shish</h1>
+
+<form method="post">
+    {% csrf_token %}
+
+    <p>Title:</p>
+    {{ form.title }}
+
+    <p>Author:</p>
+    {{ form.author }}
+
+    <p>Description:</p>
+    {{ form.description }}
+
+    <p>Published Date:</p>
+    {{ form.published_date }}
+
+    <br>
+    <button type="submit">Yuborish</button>
+</form>
+
+<br>
+<hr>
+<a href="{% url 'add_book' %}">Book</a>
+
+<a href="{% url 'home' %}">Orqaga</a>
+
+</body>
+</html>
